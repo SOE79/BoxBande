@@ -1,0 +1,2053 @@
+[
+  {
+    "id": "idee-1",
+    "etag": "start",
+    "data": {
+      "title": "Apfel-Käse-Stulle",
+      "description": "Vollkornbrot, Frischkäse, Gouda und Apfel für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Saisonale Ideen",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Frischkäse",
+          "amount": 12,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Gouda",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Apfel",
+          "amount": 60,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Brot dünn bestreichen und mit Gouda belegen.",
+        "Apfel in Spalten danebenlegen."
+      ],
+      "minutes": 4,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Apfel eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Vollkornbrot",
+        "Frischkäse"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Apfel-Käse-Stulle in einer salbeigrünen Brotdose. Sichtbar sind Vollkornbrot, Frischkäse, Gouda, Apfel entsprechend folgender Zubereitung: Brot dünn bestreichen und mit Gouda belegen. Apfel in Spalten danebenlegen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-2",
+    "etag": "start",
+    "data": {
+      "title": "Gurken-Frischkäse-Röllchen",
+      "description": "Tortilla, Frischkäse und Gurke für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Tortilla",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Frischkäse",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Gurke",
+          "amount": 50,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Tortilla bestreichen und Gurkenstifte einrollen.",
+        "In kurze Stücke schneiden."
+      ],
+      "minutes": 5,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Gurke eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Tortilla",
+        "Frischkäse"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Gurken-Frischkäse-Röllchen in einer salbeigrünen Brotdose. Sichtbar sind Tortilla, Frischkäse, Gurke entsprechend folgender Zubereitung: Tortilla bestreichen und Gurkenstifte einrollen. In kurze Stücke schneiden. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-3",
+    "etag": "start",
+    "data": {
+      "title": "Birnen-Hafer-Becher",
+      "description": "Haferflocken, Naturjoghurt und Birne für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 25,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 90,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Birne",
+          "amount": 60,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Haferflocken unter den Joghurt rühren.",
+        "Birne würfeln und darübergeben."
+      ],
+      "minutes": 4,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Birne eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Haferflocken",
+        "Naturjoghurt"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Birnen-Hafer-Becher in einer salbeigrünen Brotdose. Sichtbar sind Haferflocken, Naturjoghurt, Birne entsprechend folgender Zubereitung: Haferflocken unter den Joghurt rühren. Birne würfeln und darübergeben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-4",
+    "etag": "start",
+    "data": {
+      "title": "Karotten-Hummus-Duo",
+      "description": "Karotte, Hummus und Knäckebrot für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Karotte",
+          "amount": 60,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Hummus",
+          "amount": 35,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Knäckebrot",
+          "amount": 2,
+          "unit": "Stück",
+          "group": "Backwaren"
+        }
+      ],
+      "steps": [
+        "Karotte fein raspeln oder weich dünsten.",
+        "Hummus im Diptöpfchen und Knäckebrot separat einpacken."
+      ],
+      "minutes": 5,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Sesam"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Knäckebrot eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Karotte",
+        "Hummus"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Karotten-Hummus-Duo in einer salbeigrünen Brotdose. Sichtbar sind Karotte, Hummus, Knäckebrot entsprechend folgender Zubereitung: Karotte fein raspeln oder weich dünsten. Hummus im Diptöpfchen und Knäckebrot separat einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-5",
+    "etag": "start",
+    "data": {
+      "title": "Tomaten-Mozzarella-Box",
+      "description": "Tomate, Mozzarella, Basilikum und Vollkornbrot für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Tomate",
+          "amount": 70,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Mozzarella",
+          "amount": 40,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Basilikum",
+          "amount": 2,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        }
+      ],
+      "steps": [
+        "Tomate und Mozzarella klein schneiden.",
+        "Mit gezupftem Basilikum und Brot anrichten."
+      ],
+      "minutes": 5,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Vollkornbrot eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Tomate",
+        "Mozzarella"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Tomaten-Mozzarella-Box in einer salbeigrünen Brotdose. Sichtbar sind Tomate, Mozzarella, Basilikum, Vollkornbrot entsprechend folgender Zubereitung: Tomate und Mozzarella klein schneiden. Mit gezupftem Basilikum und Brot anrichten. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-6",
+    "etag": "start",
+    "data": {
+      "title": "Bananenquark mit Zimt",
+      "description": "Banane, Quark und Zimt für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Unter 3 Minuten",
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Banane",
+          "amount": 70,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Quark",
+          "amount": 80,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Zimt",
+          "amount": 0.2,
+          "unit": "g",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Banane mit der Gabel zerdrücken.",
+        "Quark und eine Prise Zimt unterziehen."
+      ],
+      "minutes": 2,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Zimt eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Banane",
+        "Quark"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Bananenquark mit Zimt in einer salbeigrünen Brotdose. Sichtbar sind Banane, Quark, Zimt entsprechend folgender Zubereitung: Banane mit der Gabel zerdrücken. Quark und eine Prise Zimt unterziehen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-7",
+    "etag": "start",
+    "data": {
+      "title": "Couscous mit Aprikose",
+      "description": "Couscous gegart, Aprikose, Gurke und Olivenöl für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Couscous gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Aprikose",
+          "amount": 45,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Gurke",
+          "amount": 40,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 3,
+          "unit": "ml",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Gekühlten Couscous mit fein gewürfelter Aprikose und Gurke mischen.",
+        "Öl unterrühren."
+      ],
+      "minutes": 5,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Olivenöl eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Couscous gegart",
+        "Aprikose"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Couscous mit Aprikose in einer salbeigrünen Brotdose. Sichtbar sind Couscous gegart, Aprikose, Gurke, Olivenöl entsprechend folgender Zubereitung: Gekühlten Couscous mit fein gewürfelter Aprikose und Gurke mischen. Öl unterrühren. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-8",
+    "etag": "start",
+    "data": {
+      "title": "Erbsen-Nudel-Salat",
+      "description": "Vollkornnudeln gegart, Erbsen gegart, Gouda und Naturjoghurt für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Vollkornnudeln gegart",
+          "amount": 85,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Erbsen gegart",
+          "amount": 40,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Gouda",
+          "amount": 20,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 20,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Gekühlte Nudeln und Erbsen mischen.",
+        "Käse würfeln und mit Joghurt unterheben."
+      ],
+      "minutes": 5,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Vollkornnudeln gegart",
+        "Erbsen gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Erbsen-Nudel-Salat in einer salbeigrünen Brotdose. Sichtbar sind Vollkornnudeln gegart, Erbsen gegart, Gouda, Naturjoghurt entsprechend folgender Zubereitung: Gekühlte Nudeln und Erbsen mischen. Käse würfeln und mit Joghurt unterheben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-9",
+    "etag": "start",
+    "data": {
+      "title": "Paprika-Bohnen-Wrap",
+      "description": "Tortilla, Weiße Bohnen gegart, Paprika und Zitronensaft für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Tortilla",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Weiße Bohnen gegart",
+          "amount": 50,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Paprika",
+          "amount": 45,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Zitronensaft",
+          "amount": 3,
+          "unit": "ml",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Bohnen mit Zitronensaft zerdrücken.",
+        "Mit Paprikastreifen in den Wrap rollen."
+      ],
+      "minutes": 6,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Zitronensaft eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Tortilla",
+        "Weiße Bohnen gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Paprika-Bohnen-Wrap in einer salbeigrünen Brotdose. Sichtbar sind Tortilla, Weiße Bohnen gegart, Paprika, Zitronensaft entsprechend folgender Zubereitung: Bohnen mit Zitronensaft zerdrücken. Mit Paprikastreifen in den Wrap rollen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-10",
+    "etag": "start",
+    "data": {
+      "title": "Kartoffel-Gurken-Salat",
+      "description": "Kartoffeln gegart, Gurke, Naturjoghurt und Dill für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Kartoffeln gegart",
+          "amount": 90,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Gurke",
+          "amount": 50,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Dill",
+          "amount": 1,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Gekühlte Kartoffeln und Gurke würfeln.",
+        "Joghurt mit Dill verrühren und untermischen."
+      ],
+      "minutes": 6,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Dill eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Kartoffeln gegart",
+        "Gurke"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Kartoffel-Gurken-Salat in einer salbeigrünen Brotdose. Sichtbar sind Kartoffeln gegart, Gurke, Naturjoghurt, Dill entsprechend folgender Zubereitung: Gekühlte Kartoffeln und Gurke würfeln. Joghurt mit Dill verrühren und untermischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-11",
+    "etag": "start",
+    "data": {
+      "title": "Beeren-Skyr",
+      "description": "Skyr, Erdbeere und Haferflocken für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Saisonale Ideen",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Skyr",
+          "amount": 90,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Erdbeere",
+          "amount": 60,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 15,
+          "unit": "g",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Erdbeeren klein schneiden und auf den Skyr geben.",
+        "Haferflocken trocken mitnehmen."
+      ],
+      "minutes": 3,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Haferflocken eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Skyr",
+        "Erdbeere"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Beeren-Skyr in einer salbeigrünen Brotdose. Sichtbar sind Skyr, Erdbeere, Haferflocken entsprechend folgender Zubereitung: Erdbeeren klein schneiden und auf den Skyr geben. Haferflocken trocken mitnehmen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-12",
+    "etag": "start",
+    "data": {
+      "title": "Ei-Kresse-Brot",
+      "description": "Roggenbrot, Ei hartgekocht, Frischkäse und Kresse für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Roggenbrot",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Ei hartgekocht",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Frischkäse",
+          "amount": 15,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Kresse",
+          "amount": 2,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Brot bestreichen und gekühltes Ei in Scheiben auflegen.",
+        "Kresse darüberstreuen."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch",
+        "Ei"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Kresse eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Roggenbrot",
+        "Ei hartgekocht"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Ei-Kresse-Brot in einer salbeigrünen Brotdose. Sichtbar sind Roggenbrot, Ei hartgekocht, Frischkäse, Kresse entsprechend folgender Zubereitung: Brot bestreichen und gekühltes Ei in Scheiben auflegen. Kresse darüberstreuen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-13",
+    "etag": "start",
+    "data": {
+      "title": "Melone mit Feta",
+      "description": "Wassermelone, Feta und Minze für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Wassermelone",
+          "amount": 90,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Feta",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Minze",
+          "amount": 1,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Melone entkernen und würfeln.",
+        "Feta zerbröseln und mit fein gehackter Minze ergänzen."
+      ],
+      "minutes": 3,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Minze eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Wassermelone",
+        "Feta"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Melone mit Feta in einer salbeigrünen Brotdose. Sichtbar sind Wassermelone, Feta, Minze entsprechend folgender Zubereitung: Melone entkernen und würfeln. Feta zerbröseln und mit fein gehackter Minze ergänzen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-14",
+    "etag": "start",
+    "data": {
+      "title": "Hirse-Apfel-Salat",
+      "description": "Hirse gegart, Apfel und Naturjoghurt für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Saisonale Ideen",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Hirse gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Apfel",
+          "amount": 55,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Apfel fein raspeln.",
+        "Mit gekühlter Hirse und Joghurt mischen."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Hirse gegart",
+        "Apfel"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Hirse-Apfel-Salat in einer salbeigrünen Brotdose. Sichtbar sind Hirse gegart, Apfel, Naturjoghurt entsprechend folgender Zubereitung: Apfel fein raspeln. Mit gekühlter Hirse und Joghurt mischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-15",
+    "etag": "start",
+    "data": {
+      "title": "Bunte Polenta-Sticks",
+      "description": "Polenta gegart, Paprika und Quark für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Polenta gegart",
+          "amount": 90,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Paprika",
+          "amount": 45,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Quark",
+          "amount": 35,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Feste abgekühlte Polenta in Sticks schneiden.",
+        "Paprika klein würfeln und zum Quark geben."
+      ],
+      "minutes": 5,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Quark eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Polenta gegart",
+        "Paprika"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Bunte Polenta-Sticks in einer salbeigrünen Brotdose. Sichtbar sind Polenta gegart, Paprika, Quark entsprechend folgender Zubereitung: Feste abgekühlte Polenta in Sticks schneiden. Paprika klein würfeln und zum Quark geben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-16",
+    "etag": "start",
+    "data": {
+      "title": "Avocado-Limetten-Toast",
+      "description": "Vollkorntoast, Avocado und Limettensaft für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Vollkorntoast",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Avocado",
+          "amount": 50,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Limettensaft",
+          "amount": 4,
+          "unit": "ml",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Avocado mit Limettensaft zerdrücken.",
+        "Auf Toast streichen und diagonal teilen."
+      ],
+      "minutes": 3,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Limettensaft eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Vollkorntoast",
+        "Avocado"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Avocado-Limetten-Toast in einer salbeigrünen Brotdose. Sichtbar sind Vollkorntoast, Avocado, Limettensaft entsprechend folgender Zubereitung: Avocado mit Limettensaft zerdrücken. Auf Toast streichen und diagonal teilen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-17",
+    "etag": "start",
+    "data": {
+      "title": "Pflaumen-Müsli",
+      "description": "Pflaume, Haferflocken und Naturjoghurt für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Saisonale Ideen",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Pflaume",
+          "amount": 65,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 25,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 80,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Pflaume entsteinen und klein schneiden.",
+        "Zusammen mit Haferflocken in Joghurt schichten."
+      ],
+      "minutes": 4,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Pflaume",
+        "Haferflocken"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Pflaumen-Müsli in einer salbeigrünen Brotdose. Sichtbar sind Pflaume, Haferflocken, Naturjoghurt entsprechend folgender Zubereitung: Pflaume entsteinen und klein schneiden. Zusammen mit Haferflocken in Joghurt schichten. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-18",
+    "etag": "start",
+    "data": {
+      "title": "Linsen-Möhren-Box",
+      "description": "Linsen gegart, Karotte, Olivenöl und Zitronensaft für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Linsen gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Karotte",
+          "amount": 40,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 3,
+          "unit": "ml",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Zitronensaft",
+          "amount": 3,
+          "unit": "ml",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Möhre fein raspeln.",
+        "Mit gekühlten Linsen, Öl und Zitronensaft vermengen."
+      ],
+      "minutes": 5,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [],
+      "checked": false,
+      "swaps": [
+        "Statt Zitronensaft eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Linsen gegart",
+        "Karotte"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Linsen-Möhren-Box in einer salbeigrünen Brotdose. Sichtbar sind Linsen gegart, Karotte, Olivenöl, Zitronensaft entsprechend folgender Zubereitung: Möhre fein raspeln. Mit gekühlten Linsen, Öl und Zitronensaft vermengen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-19",
+    "etag": "start",
+    "data": {
+      "title": "Pita mit Kräuterquark",
+      "description": "Pita, Quark, Schnittlauch und Gurke für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Vegetarisch",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Pita",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Quark",
+          "amount": 45,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Schnittlauch",
+          "amount": 2,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Gurke",
+          "amount": 40,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Quark und geschnittenen Schnittlauch verrühren.",
+        "Pita öffnen und mit Quark und Gurke füllen."
+      ],
+      "minutes": 5,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Gurke eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Pita",
+        "Quark"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Pita mit Kräuterquark in einer salbeigrünen Brotdose. Sichtbar sind Pita, Quark, Schnittlauch, Gurke entsprechend folgender Zubereitung: Quark und geschnittenen Schnittlauch verrühren. Pita öffnen und mit Quark und Gurke füllen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-20",
+    "etag": "start",
+    "data": {
+      "title": "Mandarinen-Reiswaffeln",
+      "description": "Mandarine, Reiswaffel und Frischkäse für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 3 Minuten",
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Mandarine",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Reiswaffel",
+          "amount": 2,
+          "unit": "Stück",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Frischkäse",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Mandarine schälen und teilen.",
+        "Frischkäse zum Dippen getrennt von den Waffeln einpacken."
+      ],
+      "minutes": 2,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Frischkäse eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Mandarine",
+        "Reiswaffel"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Mandarinen-Reiswaffeln in einer salbeigrünen Brotdose. Sichtbar sind Mandarine, Reiswaffel, Frischkäse entsprechend folgender Zubereitung: Mandarine schälen und teilen. Frischkäse zum Dippen getrennt von den Waffeln einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-21",
+    "etag": "start",
+    "data": {
+      "title": "Reis mit Edamame",
+      "description": "Reis gegart, Edamame gegart und Mais gegart für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Reis gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Edamame gegart",
+          "amount": 40,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Mais gegart",
+          "amount": 30,
+          "unit": "g",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Gut gekühlten Reis mit ausgelösten, weich gegarten Edamame und Mais vermengen."
+      ],
+      "minutes": 3,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Soja"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Mais gegart eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Reis gegart",
+        "Edamame gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Reis mit Edamame in einer salbeigrünen Brotdose. Sichtbar sind Reis gegart, Edamame gegart, Mais gegart entsprechend folgender Zubereitung: Gut gekühlten Reis mit ausgelösten, weich gegarten Edamame und Mais vermengen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-22",
+    "etag": "start",
+    "data": {
+      "title": "Kürbis-Frischkäse-Brot",
+      "description": "Dinkelbrot, Kürbis gegart und Frischkäse für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Saisonale Ideen",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Dinkelbrot",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Kürbis gegart",
+          "amount": 45,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Frischkäse",
+          "amount": 20,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Weichen Kürbis zerdrücken.",
+        "Mit Frischkäse vermengen und aufs Brot streichen."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Frischkäse eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Dinkelbrot",
+        "Kürbis gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Kürbis-Frischkäse-Brot in einer salbeigrünen Brotdose. Sichtbar sind Dinkelbrot, Kürbis gegart, Frischkäse entsprechend folgender Zubereitung: Weichen Kürbis zerdrücken. Mit Frischkäse vermengen und aufs Brot streichen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-23",
+    "etag": "start",
+    "data": {
+      "title": "Zucchini-Feta-Couscous",
+      "description": "Couscous gegart, Zucchini gegart und Feta für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Couscous gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Zucchini gegart",
+          "amount": 50,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Feta",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Gekühlte Zucchini und Feta würfeln.",
+        "Mit dem Couscous vermischen."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Feta eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Couscous gegart",
+        "Zucchini gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Zucchini-Feta-Couscous in einer salbeigrünen Brotdose. Sichtbar sind Couscous gegart, Zucchini gegart, Feta entsprechend folgender Zubereitung: Gekühlte Zucchini und Feta würfeln. Mit dem Couscous vermischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-24",
+    "etag": "start",
+    "data": {
+      "title": "Mango-Kokos-Hafer",
+      "description": "Haferflocken, Kokosjoghurt und Mango für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 25,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Kokosjoghurt",
+          "amount": 80,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Mango",
+          "amount": 60,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Hafer in Kokosjoghurt einrühren.",
+        "Mango würfeln und darauf verteilen."
+      ],
+      "minutes": 4,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Mango eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Haferflocken",
+        "Kokosjoghurt"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Mango-Kokos-Hafer in einer salbeigrünen Brotdose. Sichtbar sind Haferflocken, Kokosjoghurt, Mango entsprechend folgender Zubereitung: Hafer in Kokosjoghurt einrühren. Mango würfeln und darauf verteilen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-25",
+    "etag": "start",
+    "data": {
+      "title": "Pastinaken-Kartoffel-Dip",
+      "description": "Pastinake gegart, Kartoffeln gegart, Quark und Knäckebrot für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Pastinake gegart",
+          "amount": 45,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Kartoffeln gegart",
+          "amount": 55,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Quark",
+          "amount": 25,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Knäckebrot",
+          "amount": 2,
+          "unit": "Stück",
+          "group": "Backwaren"
+        }
+      ],
+      "steps": [
+        "Pastinake und Kartoffel mit Quark zerdrücken.",
+        "Knäckebrot zum Dippen separat einpacken."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Knäckebrot eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Pastinake gegart",
+        "Kartoffeln gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Pastinaken-Kartoffel-Dip in einer salbeigrünen Brotdose. Sichtbar sind Pastinake gegart, Kartoffeln gegart, Quark, Knäckebrot entsprechend folgender Zubereitung: Pastinake und Kartoffel mit Quark zerdrücken. Knäckebrot zum Dippen separat einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-26",
+    "etag": "start",
+    "data": {
+      "title": "Apfelmus-Pfannkuchen",
+      "description": "Pfannkuchen gegart, Apfelmus und Zimt für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Saisonale Ideen",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Pfannkuchen gegart",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Apfelmus",
+          "amount": 35,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Zimt",
+          "amount": 0.2,
+          "unit": "g",
+          "group": "Vorrat"
+        }
+      ],
+      "steps": [
+        "Gekühlten Pfannkuchen dünn mit Apfelmus bestreichen.",
+        "Mit Zimt bestäuben, einrollen und halbieren."
+      ],
+      "minutes": 3,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch",
+        "Ei"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Zimt eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Pfannkuchen gegart",
+        "Apfelmus"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Apfelmus-Pfannkuchen in einer salbeigrünen Brotdose. Sichtbar sind Pfannkuchen gegart, Apfelmus, Zimt entsprechend folgender Zubereitung: Gekühlten Pfannkuchen dünn mit Apfelmus bestreichen. Mit Zimt bestäuben, einrollen und halbieren. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-27",
+    "etag": "start",
+    "data": {
+      "title": "Spinat-Ricotta-Tasche",
+      "description": "Pita, Spinat gegart und Ricotta für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Pita",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Spinat gegart",
+          "amount": 35,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Ricotta",
+          "amount": 35,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Gekühlten Spinat ausdrücken und hacken.",
+        "Mit Ricotta verrühren und in die Pita füllen."
+      ],
+      "minutes": 5,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Ricotta eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Pita",
+        "Spinat gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Spinat-Ricotta-Tasche in einer salbeigrünen Brotdose. Sichtbar sind Pita, Spinat gegart, Ricotta entsprechend folgender Zubereitung: Gekühlten Spinat ausdrücken und hacken. Mit Ricotta verrühren und in die Pita füllen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-28",
+    "etag": "start",
+    "data": {
+      "title": "Brokkoli-Muschel-Nudeln",
+      "description": "Muschelnudeln gegart, Brokkoli gegart, Olivenöl und Parmesan für die Brotdose.",
+      "image": "/art/brot.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Ohne Brot",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Muschelnudeln gegart",
+          "amount": 80,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Brokkoli gegart",
+          "amount": 55,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 3,
+          "unit": "ml",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Parmesan",
+          "amount": 8,
+          "unit": "g",
+          "group": "Kühlregal"
+        }
+      ],
+      "steps": [
+        "Gekühlte Brokkoliröschen klein schneiden.",
+        "Mit Nudeln, Öl und geriebenem Parmesan mischen."
+      ],
+      "minutes": 4,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Parmesan eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Muschelnudeln gegart",
+        "Brokkoli gegart"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Brokkoli-Muschel-Nudeln in einer salbeigrünen Brotdose. Sichtbar sind Muschelnudeln gegart, Brokkoli gegart, Olivenöl, Parmesan entsprechend folgender Zubereitung: Gekühlte Brokkoliröschen klein schneiden. Mit Nudeln, Öl und geriebenem Parmesan mischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-29",
+    "etag": "start",
+    "data": {
+      "title": "Pfirsich-Quark-Schnitte",
+      "description": "Vollkornbrot, Quark und Pfirsich für die Brotdose.",
+      "image": "/art/garten.svg",
+      "categories": [
+        "Unter 5 Minuten",
+        "Vegetarisch",
+        "Geschwisterfreundlich",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        },
+        {
+          "name": "Quark",
+          "amount": 30,
+          "unit": "g",
+          "group": "Kühlregal"
+        },
+        {
+          "name": "Pfirsich",
+          "amount": 50,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        }
+      ],
+      "steps": [
+        "Quark aufstreichen.",
+        "Pfirsich entsteinen und dünne Spalten daneben einpacken."
+      ],
+      "minutes": 4,
+      "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Milch"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Pfirsich eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Vollkornbrot",
+        "Quark"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Pfirsich-Quark-Schnitte in einer salbeigrünen Brotdose. Sichtbar sind Vollkornbrot, Quark, Pfirsich entsprechend folgender Zubereitung: Quark aufstreichen. Pfirsich entsteinen und dünne Spalten daneben einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  },
+  {
+    "id": "idee-30",
+    "etag": "start",
+    "data": {
+      "title": "Rote-Bete-Hummus-Box",
+      "description": "Rote Bete gegart, Hummus, Gurke und Pita für die Brotdose.",
+      "image": "/art/becher.svg",
+      "categories": [
+        "Vegetarisch",
+        "Resteverwertung",
+        "Am Vorabend vorbereitbar",
+        "Herzhaft",
+        "Obst und Gemüse"
+      ],
+      "ingredients": [
+        {
+          "name": "Rote Bete gegart",
+          "amount": 35,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Hummus",
+          "amount": 35,
+          "unit": "g",
+          "group": "Vorrat"
+        },
+        {
+          "name": "Gurke",
+          "amount": 50,
+          "unit": "g",
+          "group": "Obst & Gemüse"
+        },
+        {
+          "name": "Pita",
+          "amount": 1,
+          "unit": "Stück",
+          "group": "Backwaren"
+        }
+      ],
+      "steps": [
+        "Rote Bete fein raspeln und mit Hummus verrühren.",
+        "Gurke und Pita zum Dippen schneiden."
+      ],
+      "minutes": 6,
+      "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
+      "allergens": [
+        "Gluten",
+        "Sesam"
+      ],
+      "checked": false,
+      "swaps": [
+        "Statt Pita eine verträgliche Alternative nach eigener Prüfung wählen."
+      ],
+      "tags": [
+        "Rote Bete gegart",
+        "Hummus"
+      ],
+      "favorite": false,
+      "prompt": "Realistische Food-Fotografie von Rote-Bete-Hummus-Box in einer salbeigrünen Brotdose. Sichtbar sind Rote Bete gegart, Hummus, Gurke, Pita entsprechend folgender Zubereitung: Rote Bete fein raspeln und mit Hummus verrühren. Gurke und Pita zum Dippen schneiden. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
+      "hook": "",
+      "reel": "",
+      "video": "",
+      "voice": "",
+      "scene": "",
+      "caption": "",
+      "hashtags": [],
+      "status": "Freigegeben"
+    }
+  }
+]
