@@ -45,20 +45,12 @@
       ],
       "minutes": 4,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Apfel eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Vollkornbrot",
-        "Frischkäse"
-      ],
+      "swaps": ["Apfel durch feste Birnenspalten ersetzen."],
+      "tags": ["Vollkornbrot", "Frischkäse"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Apfel-Käse-Stulle in einer salbeigrünen Brotdose. Sichtbar sind Vollkornbrot, Frischkäse, Gouda, Apfel entsprechend folgender Zubereitung: Brot dünn bestreichen und mit Gouda belegen. Apfel in Spalten danebenlegen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -78,11 +70,7 @@
       "title": "Gurken-Frischkäse-Röllchen",
       "description": "Tortilla, Frischkäse und Gurke für die Brotdose.",
       "image": "/art/idee-2.webp",
-      "categories": [
-        "Vegetarisch",
-        "Herzhaft",
-        "Obst und Gemüse"
-      ],
+      "categories": ["Vegetarisch", "Herzhaft", "Obst und Gemüse"],
       "ingredients": [
         {
           "name": "Tortilla",
@@ -109,20 +97,12 @@
       ],
       "minutes": 5,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Gurke eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Tortilla",
-        "Frischkäse"
-      ],
+      "swaps": ["Gurke durch feine Paprikastreifen ersetzen."],
+      "tags": ["Tortilla", "Frischkäse"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Gurken-Frischkäse-Röllchen in einer salbeigrünen Brotdose. Sichtbar sind Tortilla, Frischkäse, Gurke entsprechend folgender Zubereitung: Tortilla bestreichen und Gurkenstifte einrollen. In kurze Stücke schneiden. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -175,20 +155,12 @@
       ],
       "minutes": 4,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Birne eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Haferflocken",
-        "Naturjoghurt"
-      ],
+      "swaps": ["Birne durch geriebenen Apfel ersetzen."],
+      "tags": ["Haferflocken", "Naturjoghurt"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Birnen-Hafer-Becher in einer salbeigrünen Brotdose. Sichtbar sind Haferflocken, Naturjoghurt, Birne entsprechend folgender Zubereitung: Haferflocken unter den Joghurt rühren. Birne würfeln und darübergeben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -208,11 +180,7 @@
       "title": "Karotten-Hummus-Duo",
       "description": "Karotte, Hummus und Knäckebrot für die Brotdose.",
       "image": "/art/idee-4.webp",
-      "categories": [
-        "Vegetarisch",
-        "Herzhaft",
-        "Obst und Gemüse"
-      ],
+      "categories": ["Vegetarisch", "Herzhaft", "Obst und Gemüse"],
       "ingredients": [
         {
           "name": "Karotte",
@@ -239,20 +207,12 @@
       ],
       "minutes": 5,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Sesam"
-      ],
+      "allergens": ["Gluten", "Sesam"],
       "checked": false,
-      "swaps": [
-        "Statt Knäckebrot eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Karotte",
-        "Hummus"
-      ],
+      "swaps": ["Knäckebrot gegen Pita-Streifen tauschen."],
+      "tags": ["Karotte", "Hummus"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Karotten-Hummus-Duo in einer salbeigrünen Brotdose. Sichtbar sind Karotte, Hummus, Knäckebrot entsprechend folgender Zubereitung: Karotte fein raspeln oder weich dünsten. Hummus im Diptöpfchen und Knäckebrot separat einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -272,11 +232,7 @@
       "title": "Tomaten-Mozzarella-Box",
       "description": "Tomate, Mozzarella, Basilikum und Vollkornbrot für die Brotdose.",
       "image": "/art/idee-5.webp",
-      "categories": [
-        "Vegetarisch",
-        "Herzhaft",
-        "Obst und Gemüse"
-      ],
+      "categories": ["Vegetarisch", "Herzhaft", "Obst und Gemüse"],
       "ingredients": [
         {
           "name": "Tomate",
@@ -309,20 +265,12 @@
       ],
       "minutes": 5,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Vollkornbrot eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Tomate",
-        "Mozzarella"
-      ],
+      "swaps": ["Basilikum durch fein geschnittenen Schnittlauch ersetzen."],
+      "tags": ["Tomate", "Mozzarella"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Tomaten-Mozzarella-Box in einer salbeigrünen Brotdose. Sichtbar sind Tomate, Mozzarella, Basilikum, Vollkornbrot entsprechend folgender Zubereitung: Tomate und Mozzarella klein schneiden. Mit gezupftem Basilikum und Brot anrichten. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -376,19 +324,12 @@
       ],
       "minutes": 2,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Zimt eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Banane",
-        "Quark"
-      ],
+      "swaps": ["Quark durch ungesüßten Naturjoghurt ersetzen."],
+      "tags": ["Banane", "Quark"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Bananenquark mit Zimt in einer salbeigrünen Brotdose. Sichtbar sind Banane, Quark, Zimt entsprechend folgender Zubereitung: Banane mit der Gabel zerdrücken. Quark und eine Prise Zimt unterziehen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -448,19 +389,12 @@
       ],
       "minutes": 5,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten"
-      ],
+      "allergens": ["Gluten"],
       "checked": false,
-      "swaps": [
-        "Statt Olivenöl eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Couscous gegart",
-        "Aprikose"
-      ],
+      "swaps": ["Aprikose durch entsteinten Pfirsich ersetzen."],
+      "tags": ["Couscous gegart", "Aprikose"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Couscous mit Aprikose in einer salbeigrünen Brotdose. Sichtbar sind Couscous gegart, Aprikose, Gurke, Olivenöl entsprechend folgender Zubereitung: Gekühlten Couscous mit fein gewürfelter Aprikose und Gurke mischen. Öl unterrühren. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -520,20 +454,12 @@
       ],
       "minutes": 5,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Vollkornnudeln gegart",
-        "Erbsen gegart"
-      ],
+      "swaps": ["Erbsen durch gegarten Mais ersetzen."],
+      "tags": ["Vollkornnudeln gegart", "Erbsen gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Erbsen-Nudel-Salat in einer salbeigrünen Brotdose. Sichtbar sind Vollkornnudeln gegart, Erbsen gegart, Gouda, Naturjoghurt entsprechend folgender Zubereitung: Gekühlte Nudeln und Erbsen mischen. Käse würfeln und mit Joghurt unterheben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -592,19 +518,12 @@
       ],
       "minutes": 6,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten"
-      ],
+      "allergens": ["Gluten"],
       "checked": false,
-      "swaps": [
-        "Statt Zitronensaft eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Tortilla",
-        "Weiße Bohnen gegart"
-      ],
+      "swaps": ["Weiße Bohnen durch weich gegarte Kichererbsen ersetzen."],
+      "tags": ["Tortilla", "Weiße Bohnen gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Paprika-Bohnen-Wrap in einer salbeigrünen Brotdose. Sichtbar sind Tortilla, Weiße Bohnen gegart, Paprika, Zitronensaft entsprechend folgender Zubereitung: Bohnen mit Zitronensaft zerdrücken. Mit Paprikastreifen in den Wrap rollen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -664,19 +583,12 @@
       ],
       "minutes": 6,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Dill eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Kartoffeln gegart",
-        "Gurke"
-      ],
+      "swaps": ["Dill durch Schnittlauch ersetzen."],
+      "tags": ["Kartoffeln gegart", "Gurke"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Kartoffel-Gurken-Salat in einer salbeigrünen Brotdose. Sichtbar sind Kartoffeln gegart, Gurke, Naturjoghurt, Dill entsprechend folgender Zubereitung: Gekühlte Kartoffeln und Gurke würfeln. Joghurt mit Dill verrühren und untermischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -730,20 +642,12 @@
       ],
       "minutes": 3,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Haferflocken eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Skyr",
-        "Erdbeere"
-      ],
+      "swaps": ["Erdbeeren durch klein geschnittene Himbeeren ersetzen."],
+      "tags": ["Skyr", "Erdbeere"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Beeren-Skyr in einer salbeigrünen Brotdose. Sichtbar sind Skyr, Erdbeere, Haferflocken entsprechend folgender Zubereitung: Erdbeeren klein schneiden und auf den Skyr geben. Haferflocken trocken mitnehmen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -801,21 +705,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch",
-        "Ei"
-      ],
+      "allergens": ["Gluten", "Milch", "Ei"],
       "checked": false,
-      "swaps": [
-        "Statt Kresse eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Roggenbrot",
-        "Ei hartgekocht"
-      ],
+      "swaps": ["Roggenbrot durch ein passendes Vollkornbrot ersetzen."],
+      "tags": ["Roggenbrot", "Ei hartgekocht"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Ei-Kresse-Brot in einer salbeigrünen Brotdose. Sichtbar sind Roggenbrot, Ei hartgekocht, Frischkäse, Kresse entsprechend folgender Zubereitung: Brot bestreichen und gekühltes Ei in Scheiben auflegen. Kresse darüberstreuen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -868,19 +763,12 @@
       ],
       "minutes": 3,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Minze eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Wassermelone",
-        "Feta"
-      ],
+      "swaps": ["Wassermelone durch entkernte Honigmelone ersetzen."],
+      "tags": ["Wassermelone", "Feta"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Melone mit Feta in einer salbeigrünen Brotdose. Sichtbar sind Wassermelone, Feta, Minze entsprechend folgender Zubereitung: Melone entkernen und würfeln. Feta zerbröseln und mit fein gehackter Minze ergänzen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -936,19 +824,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Hirse gegart",
-        "Apfel"
-      ],
+      "swaps": ["Apfel durch Birne ersetzen."],
+      "tags": ["Hirse gegart", "Apfel"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Hirse-Apfel-Salat in einer salbeigrünen Brotdose. Sichtbar sind Hirse gegart, Apfel, Naturjoghurt entsprechend folgender Zubereitung: Apfel fein raspeln. Mit gekühlter Hirse und Joghurt mischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1002,19 +883,12 @@
       ],
       "minutes": 5,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Quark eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Polenta gegart",
-        "Paprika"
-      ],
+      "swaps": ["Paprika durch weich gegarte Karotte ersetzen."],
+      "tags": ["Polenta gegart", "Paprika"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Bunte Polenta-Sticks in einer salbeigrünen Brotdose. Sichtbar sind Polenta gegart, Paprika, Quark entsprechend folgender Zubereitung: Feste abgekühlte Polenta in Sticks schneiden. Paprika klein würfeln und zum Quark geben. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1066,19 +940,12 @@
       ],
       "minutes": 3,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten"
-      ],
+      "allergens": ["Gluten"],
       "checked": false,
-      "swaps": [
-        "Statt Limettensaft eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Vollkorntoast",
-        "Avocado"
-      ],
+      "swaps": ["Limettensaft durch Zitronensaft ersetzen."],
+      "tags": ["Vollkorntoast", "Avocado"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Avocado-Limetten-Toast in einer salbeigrünen Brotdose. Sichtbar sind Vollkorntoast, Avocado, Limettensaft entsprechend folgender Zubereitung: Avocado mit Limettensaft zerdrücken. Auf Toast streichen und diagonal teilen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1132,20 +999,12 @@
       ],
       "minutes": 4,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Naturjoghurt eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Pflaume",
-        "Haferflocken"
-      ],
+      "swaps": ["Pflaume durch Aprikose ersetzen."],
+      "tags": ["Pflaume", "Haferflocken"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Pflaumen-Müsli in einer salbeigrünen Brotdose. Sichtbar sind Pflaume, Haferflocken, Naturjoghurt entsprechend folgender Zubereitung: Pflaume entsteinen und klein schneiden. Zusammen mit Haferflocken in Joghurt schichten. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1205,17 +1064,12 @@
       ],
       "minutes": 5,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
       "allergens": [],
       "checked": false,
-      "swaps": [
-        "Statt Zitronensaft eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Linsen gegart",
-        "Karotte"
-      ],
+      "swaps": ["Karotte durch geraspelten Apfel ersetzen."],
+      "tags": ["Linsen gegart", "Karotte"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Linsen-Möhren-Box in einer salbeigrünen Brotdose. Sichtbar sind Linsen gegart, Karotte, Olivenöl, Zitronensaft entsprechend folgender Zubereitung: Möhre fein raspeln. Mit gekühlten Linsen, Öl und Zitronensaft vermengen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1235,11 +1089,7 @@
       "title": "Pita mit Kräuterquark",
       "description": "Pita, Quark, Schnittlauch und Gurke für die Brotdose.",
       "image": "/art/idee-19.webp",
-      "categories": [
-        "Vegetarisch",
-        "Geschwisterfreundlich",
-        "Obst und Gemüse"
-      ],
+      "categories": ["Vegetarisch", "Geschwisterfreundlich", "Obst und Gemüse"],
       "ingredients": [
         {
           "name": "Pita",
@@ -1272,20 +1122,12 @@
       ],
       "minutes": 5,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Gurke eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Pita",
-        "Quark"
-      ],
+      "swaps": ["Pita durch Vollkornbrot ersetzen und als Klappbrot packen."],
+      "tags": ["Pita", "Quark"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Pita mit Kräuterquark in einer salbeigrünen Brotdose. Sichtbar sind Pita, Quark, Schnittlauch, Gurke entsprechend folgender Zubereitung: Quark und geschnittenen Schnittlauch verrühren. Pita öffnen und mit Quark und Gurke füllen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1339,19 +1181,12 @@
       ],
       "minutes": 2,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Milch"
-      ],
+      "allergens": ["Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Frischkäse eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Mandarine",
-        "Reiswaffel"
-      ],
+      "swaps": ["Mandarine durch Orange in kleinen Stücken ersetzen."],
+      "tags": ["Mandarine", "Reiswaffel"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Mandarinen-Reiswaffeln in einer salbeigrünen Brotdose. Sichtbar sind Mandarine, Reiswaffel, Frischkäse entsprechend folgender Zubereitung: Mandarine schälen und teilen. Frischkäse zum Dippen getrennt von den Waffeln einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1405,19 +1240,12 @@
       ],
       "minutes": 3,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Soja"
-      ],
+      "allergens": ["Soja"],
       "checked": false,
-      "swaps": [
-        "Statt Mais gegart eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Reis gegart",
-        "Edamame gegart"
-      ],
+      "swaps": ["Edamame durch weich gegarte Erbsen ersetzen."],
+      "tags": ["Reis gegart", "Edamame gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Reis mit Edamame in einer salbeigrünen Brotdose. Sichtbar sind Reis gegart, Edamame gegart, Mais gegart entsprechend folgender Zubereitung: Gut gekühlten Reis mit ausgelösten, weich gegarten Edamame und Mais vermengen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1472,20 +1300,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Frischkäse eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Dinkelbrot",
-        "Kürbis gegart"
-      ],
+      "swaps": ["Kürbis durch weich gegarte Süßkartoffel ersetzen."],
+      "tags": ["Dinkelbrot", "Kürbis gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Kürbis-Frischkäse-Brot in einer salbeigrünen Brotdose. Sichtbar sind Dinkelbrot, Kürbis gegart, Frischkäse entsprechend folgender Zubereitung: Weichen Kürbis zerdrücken. Mit Frischkäse vermengen und aufs Brot streichen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1540,20 +1360,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Feta eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Couscous gegart",
-        "Zucchini gegart"
-      ],
+      "swaps": ["Zucchini durch gegarten Brokkoli ersetzen."],
+      "tags": ["Couscous gegart", "Zucchini gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Zucchini-Feta-Couscous in einer salbeigrünen Brotdose. Sichtbar sind Couscous gegart, Zucchini gegart, Feta entsprechend folgender Zubereitung: Gekühlte Zucchini und Feta würfeln. Mit dem Couscous vermischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1606,19 +1418,12 @@
       ],
       "minutes": 4,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten"
-      ],
+      "allergens": ["Gluten"],
       "checked": false,
-      "swaps": [
-        "Statt Mango eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Haferflocken",
-        "Kokosjoghurt"
-      ],
+      "swaps": ["Mango durch Pfirsich ersetzen."],
+      "tags": ["Haferflocken", "Kokosjoghurt"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Mango-Kokos-Hafer in einer salbeigrünen Brotdose. Sichtbar sind Haferflocken, Kokosjoghurt, Mango entsprechend folgender Zubereitung: Hafer in Kokosjoghurt einrühren. Mango würfeln und darauf verteilen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1678,20 +1483,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Knäckebrot eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Pastinake gegart",
-        "Kartoffeln gegart"
-      ],
+      "swaps": ["Pastinake durch weich gegarte Karotte ersetzen."],
+      "tags": ["Pastinake gegart", "Kartoffeln gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Pastinaken-Kartoffel-Dip in einer salbeigrünen Brotdose. Sichtbar sind Pastinake gegart, Kartoffeln gegart, Quark, Knäckebrot entsprechend folgender Zubereitung: Pastinake und Kartoffel mit Quark zerdrücken. Knäckebrot zum Dippen separat einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1747,21 +1544,12 @@
       ],
       "minutes": 3,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch",
-        "Ei"
-      ],
+      "allergens": ["Gluten", "Milch", "Ei"],
       "checked": false,
-      "swaps": [
-        "Statt Zimt eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Pfannkuchen gegart",
-        "Apfelmus"
-      ],
+      "swaps": ["Apfelmus durch ungesüßtes Birnenmus ersetzen."],
+      "tags": ["Pfannkuchen gegart", "Apfelmus"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Apfelmus-Pfannkuchen in einer salbeigrünen Brotdose. Sichtbar sind Pfannkuchen gegart, Apfelmus, Zimt entsprechend folgender Zubereitung: Gekühlten Pfannkuchen dünn mit Apfelmus bestreichen. Mit Zimt bestäuben, einrollen und halbieren. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1814,20 +1602,12 @@
       ],
       "minutes": 5,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Ricotta eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Pita",
-        "Spinat gegart"
-      ],
+      "swaps": ["Ricotta durch Quark ersetzen."],
+      "tags": ["Pita", "Spinat gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Spinat-Ricotta-Tasche in einer salbeigrünen Brotdose. Sichtbar sind Pita, Spinat gegart, Ricotta entsprechend folgender Zubereitung: Gekühlten Spinat ausdrücken und hacken. Mit Ricotta verrühren und in die Pita füllen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1887,20 +1667,12 @@
       ],
       "minutes": 4,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Parmesan eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Muschelnudeln gegart",
-        "Brokkoli gegart"
-      ],
+      "swaps": ["Muschelnudeln durch kleine Spiralnudeln ersetzen."],
+      "tags": ["Muschelnudeln gegart", "Brokkoli gegart"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Brokkoli-Muschel-Nudeln in einer salbeigrünen Brotdose. Sichtbar sind Muschelnudeln gegart, Brokkoli gegart, Olivenöl, Parmesan entsprechend folgender Zubereitung: Gekühlte Brokkoliröschen klein schneiden. Mit Nudeln, Öl und geriebenem Parmesan mischen. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -1952,20 +1724,12 @@
       ],
       "minutes": 4,
       "evening": "Obst und Gemüse waschen, Behälter bereitlegen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Milch"
-      ],
+      "allergens": ["Gluten", "Milch"],
       "checked": false,
-      "swaps": [
-        "Statt Pfirsich eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Vollkornbrot",
-        "Quark"
-      ],
+      "swaps": ["Pfirsich durch weiche Birne ersetzen."],
+      "tags": ["Vollkornbrot", "Quark"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Pfirsich-Quark-Schnitte in einer salbeigrünen Brotdose. Sichtbar sind Vollkornbrot, Quark, Pfirsich entsprechend folgender Zubereitung: Quark aufstreichen. Pfirsich entsteinen und dünne Spalten daneben einpacken. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
@@ -2024,20 +1788,12 @@
       ],
       "minutes": 6,
       "evening": "Gegarte Komponenten am Vorabend zubereiten, zügig abkühlen und kalt stellen.",
-      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben.",
+      "slots": "Feuchte Zutaten in ein auslaufsicheres Fach geben. Trockenes getrennt einpacken.",
       "transport": "Bis zum Packen kühl stellen und mit Kühlakku transportieren.",
-      "allergens": [
-        "Gluten",
-        "Sesam"
-      ],
+      "allergens": ["Gluten", "Sesam"],
       "checked": false,
-      "swaps": [
-        "Statt Pita eine verträgliche Alternative nach eigener Prüfung wählen."
-      ],
-      "tags": [
-        "Rote Bete gegart",
-        "Hummus"
-      ],
+      "swaps": ["Pita durch Knäckebrot ersetzen."],
+      "tags": ["Rote Bete gegart", "Hummus"],
       "favorite": false,
       "prompt": "Realistische Food-Fotografie von Rote-Bete-Hummus-Box in einer salbeigrünen Brotdose. Sichtbar sind Rote Bete gegart, Hummus, Gurke, Pita entsprechend folgender Zubereitung: Rote Bete fein raspeln und mit Hummus verrühren. Gurke und Pita zum Dippen schneiden. Weiches Tageslicht von links, heller Holztisch, Draufsicht, natürliche Farben, keine Schrift oder Personen.",
       "hook": "",
