@@ -1,8 +1,7 @@
 {
   "name": "boxbande",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Privater Brotdosen-Assistent für Familien",
   "scripts": {
     "test": "vitest run",
     "dev": "next dev",
@@ -16,15 +15,10 @@
     "type": "git",
     "url": "git+https://github.com/SOE79/BoxBande.git"
   },
-  "keywords": [],
   "author": "",
-  "license": "ISC",
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/SOE79/BoxBande/issues"
-  },
   "homepage": "https://github.com/SOE79/BoxBande#readme",
-  "private": "true",
+  "private": true,
   "dependencies": {
     "@fontsource/dm-sans": "^5.3.1",
     "@node-rs/argon2": "^2.2.2",
@@ -51,8 +45,12 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

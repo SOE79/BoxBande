@@ -5,7 +5,7 @@
     "data": {
       "title": "Apfel-Käse-Stulle",
       "description": "Vollkornbrot, Frischkäse, Gouda und Apfel für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-1.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -77,7 +77,7 @@
     "data": {
       "title": "Gurken-Frischkäse-Röllchen",
       "description": "Tortilla, Frischkäse und Gurke für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-2.webp",
       "categories": [
         "Vegetarisch",
         "Herzhaft",
@@ -141,7 +141,7 @@
     "data": {
       "title": "Birnen-Hafer-Becher",
       "description": "Haferflocken, Naturjoghurt und Birne für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-3.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -207,7 +207,7 @@
     "data": {
       "title": "Karotten-Hummus-Duo",
       "description": "Karotte, Hummus und Knäckebrot für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-4.webp",
       "categories": [
         "Vegetarisch",
         "Herzhaft",
@@ -271,7 +271,7 @@
     "data": {
       "title": "Tomaten-Mozzarella-Box",
       "description": "Tomate, Mozzarella, Basilikum und Vollkornbrot für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-5.webp",
       "categories": [
         "Vegetarisch",
         "Herzhaft",
@@ -341,7 +341,7 @@
     "data": {
       "title": "Bananenquark mit Zimt",
       "description": "Banane, Quark und Zimt für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-6.webp",
       "categories": [
         "Unter 3 Minuten",
         "Unter 5 Minuten",
@@ -407,7 +407,7 @@
     "data": {
       "title": "Couscous mit Aprikose",
       "description": "Couscous gegart, Aprikose, Gurke und Olivenöl für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-7.webp",
       "categories": [
         "Ohne Brot",
         "Vegetarisch",
@@ -479,7 +479,7 @@
     "data": {
       "title": "Erbsen-Nudel-Salat",
       "description": "Vollkornnudeln gegart, Erbsen gegart, Gouda und Naturjoghurt für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-8.webp",
       "categories": [
         "Ohne Brot",
         "Vegetarisch",
@@ -552,7 +552,7 @@
     "data": {
       "title": "Paprika-Bohnen-Wrap",
       "description": "Tortilla, Weiße Bohnen gegart, Paprika und Zitronensaft für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-9.webp",
       "categories": [
         "Vegetarisch",
         "Resteverwertung",
@@ -623,7 +623,7 @@
     "data": {
       "title": "Kartoffel-Gurken-Salat",
       "description": "Kartoffeln gegart, Gurke, Naturjoghurt und Dill für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-10.webp",
       "categories": [
         "Ohne Brot",
         "Vegetarisch",
@@ -695,7 +695,7 @@
     "data": {
       "title": "Beeren-Skyr",
       "description": "Skyr, Erdbeere und Haferflocken für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-11.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -762,7 +762,7 @@
     "data": {
       "title": "Ei-Kresse-Brot",
       "description": "Roggenbrot, Ei hartgekocht, Frischkäse und Kresse für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-12.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -834,7 +834,7 @@
     "data": {
       "title": "Melone mit Feta",
       "description": "Wassermelone, Feta und Minze für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-13.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -899,7 +899,7 @@
     "data": {
       "title": "Hirse-Apfel-Salat",
       "description": "Hirse gegart, Apfel und Naturjoghurt für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-14.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -967,7 +967,7 @@
     "data": {
       "title": "Bunte Polenta-Sticks",
       "description": "Polenta gegart, Paprika und Quark für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-15.webp",
       "categories": [
         "Ohne Brot",
         "Vegetarisch",
@@ -1033,7 +1033,7 @@
     "data": {
       "title": "Avocado-Limetten-Toast",
       "description": "Vollkorntoast, Avocado und Limettensaft für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-16.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -1097,7 +1097,7 @@
     "data": {
       "title": "Pflaumen-Müsli",
       "description": "Pflaume, Haferflocken und Naturjoghurt für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-17.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1164,7 +1164,7 @@
     "data": {
       "title": "Linsen-Möhren-Box",
       "description": "Linsen gegart, Karotte, Olivenöl und Zitronensaft für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-18.webp",
       "categories": [
         "Ohne Brot",
         "Vegetarisch",
@@ -1234,7 +1234,7 @@
     "data": {
       "title": "Pita mit Kräuterquark",
       "description": "Pita, Quark, Schnittlauch und Gurke für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-19.webp",
       "categories": [
         "Vegetarisch",
         "Geschwisterfreundlich",
@@ -1304,7 +1304,7 @@
     "data": {
       "title": "Mandarinen-Reiswaffeln",
       "description": "Mandarine, Reiswaffel und Frischkäse für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-20.webp",
       "categories": [
         "Unter 3 Minuten",
         "Unter 5 Minuten",
@@ -1370,7 +1370,7 @@
     "data": {
       "title": "Reis mit Edamame",
       "description": "Reis gegart, Edamame gegart und Mais gegart für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-21.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1436,7 +1436,7 @@
     "data": {
       "title": "Kürbis-Frischkäse-Brot",
       "description": "Dinkelbrot, Kürbis gegart und Frischkäse für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-22.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -1504,7 +1504,7 @@
     "data": {
       "title": "Zucchini-Feta-Couscous",
       "description": "Couscous gegart, Zucchini gegart und Feta für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-23.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1572,7 +1572,7 @@
     "data": {
       "title": "Mango-Kokos-Hafer",
       "description": "Haferflocken, Kokosjoghurt und Mango für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-24.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1637,7 +1637,7 @@
     "data": {
       "title": "Pastinaken-Kartoffel-Dip",
       "description": "Pastinake gegart, Kartoffeln gegart, Quark und Knäckebrot für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-25.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -1710,7 +1710,7 @@
     "data": {
       "title": "Apfelmus-Pfannkuchen",
       "description": "Pfannkuchen gegart, Apfelmus und Zimt für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-26.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1780,7 +1780,7 @@
     "data": {
       "title": "Spinat-Ricotta-Tasche",
       "description": "Pita, Spinat gegart und Ricotta für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-27.webp",
       "categories": [
         "Vegetarisch",
         "Resteverwertung",
@@ -1846,7 +1846,7 @@
     "data": {
       "title": "Brokkoli-Muschel-Nudeln",
       "description": "Muschelnudeln gegart, Brokkoli gegart, Olivenöl und Parmesan für die Brotdose.",
-      "image": "/art/brot.svg",
+      "image": "/art/idee-28.webp",
       "categories": [
         "Unter 5 Minuten",
         "Ohne Brot",
@@ -1919,7 +1919,7 @@
     "data": {
       "title": "Pfirsich-Quark-Schnitte",
       "description": "Vollkornbrot, Quark und Pfirsich für die Brotdose.",
-      "image": "/art/garten.svg",
+      "image": "/art/idee-29.webp",
       "categories": [
         "Unter 5 Minuten",
         "Vegetarisch",
@@ -1984,7 +1984,7 @@
     "data": {
       "title": "Rote-Bete-Hummus-Box",
       "description": "Rote Bete gegart, Hummus, Gurke und Pita für die Brotdose.",
-      "image": "/art/becher.svg",
+      "image": "/art/idee-30.webp",
       "categories": [
         "Vegetarisch",
         "Resteverwertung",
