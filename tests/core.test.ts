@@ -267,19 +267,17 @@ it("tauscht zwei Wochentage atomar und lässt gesperrte Tage stehen", async () =
 it("weist Modellaufrufe mit unbekannten Preisen vor der Generierung zurück", async () => {
   const { generate, defaults } = await import("@/lib/ai");
   const model = "synthetisch/test";
-  const fetcher = vi
-    .spyOn(globalThis, "fetch")
-    .mockResolvedValue(
-      Response.json({
-        data: [
-          {
-            id: model,
-            context_length: 100,
-            pricing: { prompt: "0", completion: "0", image: "unbekannt" },
-          },
-        ],
-      }),
-    );
+  const fetcher = vi.spyOn(globalThis, "fetch").mockResolvedValue(
+    Response.json({
+      data: [
+        {
+          id: model,
+          context_length: 100,
+          pricing: { prompt: "0", completion: "0", image: "unbekannt" },
+        },
+      ],
+    }),
+  );
   try {
     await expect(
       generate(
@@ -328,4 +326,29 @@ it("prüft den Bildinhalt, bereinigt Metadaten und schützt den Abruf", async ()
   expect(meta.exif).toBeUndefined();
   await logout();
   expect((await read()).status).toBe(403);
+});
+
+it("sichert den gesamten Store und erkennt eine unvollständige Sicherung vor der Wiederherstellung", async () => {
+  const { exportStore, restoreStore } = await import("../scripts/backup.mjs");
+  const fs = await import("node:fs/promises");
+  const os = await import("node:os");
+  const path = await import("node:path");
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), "boxbande-test-"));
+  try {
+    const u = await admin();
+    const file = path.join(dir, "familie.jsonl");
+    await db.write("users/" + u.id + "/settings.json", { schemaVersion: 1 });
+    expect(await exportStore(file)).toBe(2);
+    reset();
+    expect(await restoreStore(file)).toBe(2);
+    expect((await db.read<User>(boot))?.value.id).toBe(u.id);
+    expect(await restoreStore(file)).toBe(2);
+    const text = await fs.readFile(file, "utf8");
+    await fs.writeFile(file, text.split("\n").slice(0, -2).join("\n"));
+    reset();
+    await expect(restoreStore(file)).rejects.toThrow();
+    expect(await db.read(boot)).toBeNull();
+  } finally {
+    await fs.rm(dir, { recursive: true, force: true });
+  }
 });

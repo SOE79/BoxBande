@@ -20,3 +20,18 @@ Node.js 24 und npm verwenden. `npm ci`, `npm run build` und `npm start` starten 
 [Installation](docs/INSTALLATION.md) · [Vercel einrichten](docs/VERCEL_SETUP.md) · [Sicherheit](docs/SECURITY.md) · [Architektur](docs/ARCHITECTURE.md) · [Persönliche KI](docs/AI_SETUP.md) · [Sicherung](docs/BACKUP.md) · [Ausbau und Grenzen](docs/ROADMAP.md)
 
 Die Produktion benötigt ausschließlich Next.js auf Vercel und einen privaten Vercel Blob Store. Ein lokaler Testadapter bedient ausschließlich automatisierte Testläufe. Keine Kontodaten, Kundendaten oder Schlüssel gehören ins Repository.
+
+## Dateien im Repository
+
+| Bereich | Einstieg |
+| --- | --- |
+| App, Anmeldung und Navigation | `app/page.tsx`, `app/layout.tsx`, `components/access.tsx`, `components/workspace.tsx` |
+| Design, Formulare und Statistik | `app/globals.css`, `components/editor.tsx`, `components/stats.tsx`, `components/ui/button.tsx`, `components.json` |
+| Vercel Functions | `app/api/` mit Auth, Familiendaten, Einstellungen, Fotos, Sicherung, Administration und KI |
+| Authentifizierung und Speicherung | `lib/auth.ts`, `lib/storage.ts`, `lib/records.ts`, `lib/model.ts` |
+| Regelwerk und Katalog | `lib/planning.ts`, `lib/weeks.ts`, `lib/seeds.json`, `public/art/` |
+| Persönliche KI und Admin-Oberfläche | `lib/ai.ts`, `components/account.tsx` |
+| Installation auf Mobilgeräten | `public/manifest.webmanifest`, `public/sw.js`, `public/offline.html`, `public/icons/` |
+| Vollständige Store-Sicherung | `scripts/backup.mjs` |
+| Automatisierte Prüfungen | `tests/core.test.ts`, `tests/browser/family.spec.ts`, `tests/blob.ts` |
+| Projektbetrieb | `.env.example`, `docs/`, `AGENTS.md`, `CHANGELOG.md` |

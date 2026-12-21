@@ -16,10 +16,25 @@ import {
 import { db, collect, Problem } from "@/lib/storage";
 import { json, body, failure } from "@/lib/http";
 import { uuid } from "@/lib/model";
-export async function GET() {
+export async function GET(req: Request) {
   try {
     const s = await identity();
     if (s.user.role !== "Administrator") throw deny();
+    if (new URL(req.url).searchParams.get("usage") === "1") {
+      const { list } = await import("@vercel/blob");
+      let cursor: string | undefined,
+        bytes = 0,
+        count = 0;
+      do {
+        const page = await list({ cursor, limit: 1000 });
+        for (const blob of page.blobs) {
+          bytes += blob.size;
+          count++;
+        }
+        cursor = page.hasMore ? page.cursor : undefined;
+      } while (cursor);
+      return json({ bytes, count });
+    }
     const rows = await collect<User>("users/by-email/");
     const first = await db.read<User>(boot);
     return json({

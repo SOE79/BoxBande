@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 export default function Access({
   mode,
 }: {
-  mode: "config" | "setup" | "login" | "unavailable";
+  mode: "config" | "setup" | "login" | "unavailable" | "token";
 }) {
   const {
     register,
@@ -28,7 +28,7 @@ export default function Access({
         <img
           className="cover"
           src="/art/idee-1.webp"
-          alt="Illustrierte Brotdose mit Sandwich und Gemüse"
+          alt="Brotdose mit Käsebrot und Apfelspalten"
         />
       </section>
       <section className="entryform">
@@ -37,12 +37,19 @@ export default function Access({
             {
               config: "BoxBande einrichten",
               setup: "Familie starten",
+              token: "Einrichtungstoken fehlt",
               login: "Willkommen zurück",
               unavailable: "Speicher nicht erreichbar",
             }[mode]
           }
         </h2>
-        {mode === "config" ? (
+        {mode === "token" ? (
+          <p>
+            Setze INITIAL_SETUP_TOKEN in den Vercel-Umgebungsvariablen und
+            stelle die App erneut bereit. Danach kannst du das erste
+            Administratorkonto anlegen.
+          </p>
+        ) : mode === "config" ? (
           <p>
             Hinterlege im Vercel-Projekt den privaten Blob-Zugang, das
             Sitzungsgeheimnis und die öffentliche App-Adresse. Stelle die App

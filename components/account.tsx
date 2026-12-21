@@ -47,7 +47,8 @@ export default function Account({
     [feature, selectFeature] = useState("Rezept generieren"),
     [result, setResult] = useState(""),
     [key, token] = useState(""),
-    [file, setFile] = useState<File | null>(null);
+    [file, setFile] = useState<File | null>(null),
+    [usage, setUsage] = useState<{ bytes: number; count: number } | null>(null);
   async function load() {
     if (admin) setMembers((await request<{ users: Member[] }>("admin")).users);
     else setAI(await request<AI>("ai"));
@@ -340,10 +341,32 @@ export default function Account({
             </article>
             <article>
               <h2>Systemstatus</h2>
+              <Button
+                variant="outline"
+                onClick={() =>
+                  void run(async () =>
+                    setUsage(
+                      await request<{ bytes: number; count: number }>(
+                        "admin?usage=1",
+                      ),
+                    ),
+                  )
+                }
+              >
+                Speicherbelegung ermitteln
+              </Button>
+              {usage && (
+                <p>
+                  {usage.count} Dateien ·{" "}
+                  {(usage.bytes / 1048576).toLocaleString("de-DE", {
+                    maximumFractionDigits: 2,
+                  })}{" "}
+                  MiB zum Abfragezeitpunkt
+                </p>
+              )}
               <p>
                 Privater Speicher{" "}
                 {members.length ? "erreichbar" : "wird geprüft"}.
-                Gesamtspeicherverbrauch im Vercel-Dashboard einsehen.
               </p>
             </article>
           </>

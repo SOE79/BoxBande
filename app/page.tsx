@@ -11,7 +11,11 @@ async function state() {
     if (e instanceof Problem) {
       try {
         return {
-          mode: (await db.read(boot)) ? ("login" as const) : ("setup" as const),
+          mode: (await db.read(boot))
+            ? ("login" as const)
+            : process.env.INITIAL_SETUP_TOKEN
+              ? ("setup" as const)
+              : ("token" as const),
         };
       } catch {}
     }
