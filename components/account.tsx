@@ -97,10 +97,21 @@ export default function Account({
             <article>
               <h2>Benutzerverwaltung</h2>
               <form
+                autoComplete="off"
                 onSubmit={(e) => {
                   e.preventDefault();
-                  const b = inputs(e.currentTarget);
-                  void call("admin", { ...b, action: "create" });
+                  const form = e.currentTarget;
+                  const { memberEmail, memberPassword, ...fields } =
+                    inputs(form);
+                  void run(async () => {
+                    await request("admin", {
+                      ...fields,
+                      action: "create",
+                      email: memberEmail,
+                      password: memberPassword,
+                    });
+                    form.reset();
+                  });
                 }}
               >
                 <label>
@@ -108,14 +119,26 @@ export default function Account({
                   <input required name="name" />
                 </label>
                 <label>
-                  E-Mail
-                  <input required name="email" type="email" />
+                  E-Mail des neuen Benutzers
+                  <input
+                    required
+                    name="memberEmail"
+                    type="email"
+                    autoComplete="off"
+                    data-1p-ignore
+                    data-lpignore="true"
+                    data-keeper-ignore="true"
+                  />
                 </label>
                 <label>
                   Startpasswort
                   <input
-                    name="password"
+                    name="memberPassword"
                     type="password"
+                    autoComplete="new-password"
+                    data-1p-ignore
+                    data-lpignore="true"
+                    data-keeper-ignore="true"
                     required
                     minLength={12}
                   />
@@ -139,7 +162,12 @@ export default function Account({
                       ))}
                   </select>
                 </label>
-                <Button>Benutzer anlegen</Button>
+                <div className="actions">
+                  <Button>Benutzer anlegen</Button>
+                  <Button type="reset" variant="outline">
+                    Formular leeren
+                  </Button>
+                </div>
               </form>
               {members.map((m) => (
                 <details key={m.id}>

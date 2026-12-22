@@ -111,6 +111,32 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Einstellungen", exact: true })
     .click();
   await expect(page.getByText("KI serverseitig deaktiviert.")).toBeVisible();
+  await page
+    .getByRole("button", { name: "Administration", exact: true })
+    .click();
+  const email = page.getByLabel("E-Mail des neuen Benutzers");
+  const password = page.getByLabel("Startpasswort");
+  await expect(email).toHaveValue("");
+  await expect(password).toHaveValue("");
+  await expect(email).toHaveAttribute("autocomplete", "off");
+  await expect(password).toHaveAttribute("autocomplete", "new-password");
+  await email.fill("eltern@example.invalid");
+  await password.fill("synthetische-familie-123");
+  await page.getByRole("button", { name: "Formular leeren" }).click();
+  await expect(email).toHaveValue("");
+  await expect(password).toHaveValue("");
+  await page.getByLabel("Anzeigename").fill("Testmitglied");
+  await email.fill("mitglied@example.invalid");
+  await password.fill("synthetisches-mitglied-123");
+  await page
+    .getByRole("button", { name: "Benutzer anlegen", exact: true })
+    .click();
+  await expect(page.getByText("Testmitglied · Familienmitglied")).toBeVisible();
+  await expect(email).toHaveValue("");
+  await expect(password).toHaveValue("");
+  await page
+    .getByRole("button", { name: "Einstellungen", exact: true })
+    .click();
   await page.getByRole("button", { name: "Abmelden" }).click();
   await expect(page.getByRole("button", { name: "Anmelden" })).toBeVisible();
 });
