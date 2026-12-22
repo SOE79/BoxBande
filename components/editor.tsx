@@ -125,6 +125,11 @@ export function Editor({
                   <legend>Zutaten</legend>
                   {foods.map((f, i) => (
                     <div className="ingredient" key={i}>
+                      {f.compartment && (
+                        <strong style={{ gridColumn: "1 / -1" }}>
+                          {f.compartment}
+                        </strong>
+                      )}
                       {(["name", "amount", "unit", "group"] as const).map(
                         (field) => (
                           <label key={field}>

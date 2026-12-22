@@ -9,6 +9,7 @@ export const ingredient = z.object({
   amount: z.number().positive().max(10000),
   unit: short,
   group: short,
+  compartment: short.optional(),
 });
 export type Ingredient = z.infer<typeof ingredient>;
 export const child = z.object({

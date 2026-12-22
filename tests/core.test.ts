@@ -352,3 +352,19 @@ it("sichert den gesamten Store und erkennt eine unvollständige Sicherung vor de
     await fs.rm(dir, { recursive: true, force: true });
   }
 });
+it("füllt Fächer passend zum Profil und behält die Aufteilung beim Einlesen", async () => {
+  const { optionsFor, packSection } = await import("@/lib/compartments");
+  expect(optionsFor("Käse", kid)).toEqual([]);
+  expect(optionsFor("Obst", { ...kid, likes: ["Birne"] })[0]).toBe("Birne");
+  const food = packSection("Obst", "Birne", 0);
+  const { ingredient } = await import("@/lib/model");
+  expect(ingredient.parse(food).compartment).toBe("Fach 1 · Obst");
+  expect(
+    ingredient.parse({
+      name: "Birne",
+      amount: 60,
+      unit: "g",
+      group: "Obst & Gemüse",
+    }).compartment,
+  ).toBeUndefined();
+});

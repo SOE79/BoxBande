@@ -541,3 +541,53 @@ article h3 {
     transition: none !important;
   }
 }
+.compartments {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #edf2e8;
+  margin: 0 0 20px;
+}
+.compartments summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  color: var(--green);
+}
+.compartments summary span {
+  flex: 1;
+}
+.compartments summary small {
+  display: block;
+}
+.compartment-body {
+  display: grid;
+  gap: 14px;
+  padding: 0 16px 16px;
+}
+.compartment-body > label {
+  max-width: 180px;
+}
+.compartment-body > .btn {
+  justify-self: start;
+}
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+  gap: 10px;
+}
+.slot-grid fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  padding: 10px 12px;
+}
+.slot-grid legend {
+  font-weight: bold;
+  color: var(--green);
+}
+.slot-grid label + label {
+  margin-top: 8px;
+}

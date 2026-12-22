@@ -8,3 +8,4 @@
 - Persönliche OpenRouter-Konfiguration mit AES-GCM, Nutzungsprotokoll und serverseitiger Budgetreservierung.
 - Redaktioneller Export, Verwaltung, Familiensicherung, mobile Navigation und installierbare PWA.
 - Vollständige Betreibersicherung mit Wiederherstellung, Vollständigkeitsprüfung und Konflikterkennung. Speicherbelegung auf ausdrückliche Admin-Abfrage.
+- Fächerplaner unter Ideen mit frei wählbaren Kategorien, Kinderprofil-Ausschlüssen und gespeicherter Fachzuordnung im Tagebuch.

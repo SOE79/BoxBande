@@ -25,6 +25,47 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Ideen", exact: true })
     .first()
     .click();
+  await page.getByText("Ideen nach Fächern", { exact: true }).click();
+  await page
+    .getByRole("button", { name: "Andere Kombination vorschlagen" })
+    .click();
+  await expect(
+    page
+      .getByRole("group", { name: "Fach 1", exact: true })
+      .getByLabel("Füllung"),
+  ).toHaveValue("Birne");
+  await page.getByLabel("Anzahl der Fächer").selectOption("4");
+  const fourth = page.getByRole("group", { name: "Fach 4", exact: true });
+  await fourth.getByLabel("Kategorie").selectOption("Gemüse");
+  await fourth.getByLabel("Füllung").selectOption("Kohlrabi");
+  await page.getByRole("button", { name: "Als Brotdose übernehmen" }).click();
+  await expect(
+    page.getByRole("dialog").getByText("Fach 4 · Gemüse", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Speichern", exact: true }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await page
+    .getByRole("button", { name: "Tagebuch", exact: true })
+    .first()
+    .click();
+  await expect(
+    page.getByRole("combobox", {
+      name: "Fach 4 · Gemüse · Kohlrabi",
+      exact: true,
+    }),
+  ).toBeVisible();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page
+    .getByRole("button", { name: "Löschen", exact: true })
+    .first()
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "4-Fächer-Dose" }),
+  ).toHaveCount(0);
+  await page
+    .getByRole("button", { name: "Ideen", exact: true })
+    .first()
+    .click();
   await page.getByRole("button", { name: /Apfel-Käse-Stulle/ }).click();
   await page.getByRole("button", { name: "Brotdose packen" }).click();
   await page.getByRole("button", { name: "Speichern", exact: true }).click();

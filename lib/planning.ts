@@ -1,10 +1,14 @@
+import { knownFillingLabels } from "./compartments";
 import type { Child, Recipe, Row, Lunch, Ingredient } from "./model";
 const norm = (s: string) => s.toLocaleLowerCase("de").trim();
 export function allowed(
   c: Child,
   r: Pick<Recipe, "ingredients" | "allergens">,
 ) {
-  const words = [...r.ingredients.map((i) => i.name), ...r.allergens].map(norm);
+  const words = [
+    ...r.ingredients.flatMap((i) => knownFillingLabels(i.name)),
+    ...r.allergens,
+  ].map(norm);
   return !c.excluded.some((x) => words.some((w) => w.includes(norm(x))));
 }
 export function rank(

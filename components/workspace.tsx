@@ -1,4 +1,5 @@
 "use client";
+import Compartments from "./compartments";
 import { useEffect, useState, useRef } from "react";
 import {
   House,
@@ -616,6 +617,23 @@ export default function Workspace({ user }: { user: Profile }) {
         )}
         {tab === "Ideen" && (
           <>
+            <Compartments
+              key={kid + ":" + child?.data.slots}
+              child={child?.data}
+              pack={(ingredients) =>
+                lunch(undefined, {
+                  childId: kid,
+                  date: day,
+                  title: ingredients.length + "-Fächer-Dose",
+                  ingredients,
+                  minutes: Math.max(1, ingredients.length),
+                  favorite: false,
+                  before: null,
+                  after: null,
+                  feedback: {},
+                })
+              }
+            />
             <div className="filters">
               <label>
                 Rezept suchen
@@ -727,6 +745,7 @@ export default function Workspace({ user }: { user: Profile }) {
                     <h3>{r.data.title}</h3>
                     {r.data.ingredients.map((i, n) => (
                       <label key={n}>
+                        {i.compartment && i.compartment + " · "}
                         {i.name}
                         <select
                           disabled={busy}
