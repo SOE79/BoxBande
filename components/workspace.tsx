@@ -1,4 +1,5 @@
 "use client";
+import BoxGallery, { type BoxIdea } from "./box-gallery";
 import Compartments from "./compartments";
 import { useEffect, useState, useRef } from "react";
 import {
@@ -93,6 +94,8 @@ const empty: Data = {
   categories: [],
 };
 export default function Workspace({ user }: { user: Profile }) {
+  const [ideaView, setIdeaView] = useState("Brotdosen");
+  const [template, setTemplate] = useState<BoxIdea>();
   const [data, setData] = useState<Data>(empty),
     [tab, nav] = useState<Tab>("Heute"),
     [kid, choose] = useState(""),
@@ -164,6 +167,7 @@ export default function Workspace({ user }: { user: Profile }) {
   const next = ranked[0];
   function go(t: Tab) {
     nav(t);
+    if (t === "Ideen") setIdeaView("Brotdosen");
     msg("");
     show(null);
     setQuick(false);
@@ -231,6 +235,23 @@ export default function Workspace({ user }: { user: Profile }) {
             feedback: {},
             ...(r ? { recipeId: r.id } : {}),
           },
+    });
+  }
+  function packIdea(
+    ingredients: import("@/lib/model").Ingredient[],
+    title = ingredients.length + "-Fächer-Dose",
+    minutes = ingredients.length,
+  ) {
+    lunch(undefined, {
+      childId: kid,
+      date: day,
+      title,
+      ingredients,
+      minutes,
+      favorite: false,
+      before: null,
+      after: null,
+      feedback: {},
     });
   }
   async function planWeek(children: Row<Child>[], copy = false) {
@@ -366,6 +387,7 @@ export default function Workspace({ user }: { user: Profile }) {
       value={kid}
       onChange={(e) => {
         const id = e.target.value;
+        setTemplate(undefined);
         choose(id);
         void request<{ etag: string }>("preferences", {
           childId: id,
@@ -502,6 +524,7 @@ export default function Workspace({ user }: { user: Profile }) {
                 "Nur 3 Minuten Zeit",
                 () => {
                   go("Ideen");
+                  setIdeaView("Rezepte");
                   setQuick(true);
                 },
                 Clock,
@@ -510,6 +533,7 @@ export default function Workspace({ user }: { user: Profile }) {
                 "Vorhandene Zutaten",
                 () => {
                   go("Ideen");
+                  setIdeaView("Rezepte");
                   requestAnimationFrame(() =>
                     document.getElementById("vorrat")?.focus(),
                   );
@@ -628,82 +652,112 @@ export default function Workspace({ user }: { user: Profile }) {
         )}
         {tab === "Ideen" && (
           <>
-            <Compartments
-              key={kid + ":" + child?.data.slots}
-              child={child?.data}
-              pack={(ingredients) =>
-                lunch(undefined, {
-                  childId: kid,
-                  date: day,
-                  title: ingredients.length + "-Fächer-Dose",
-                  ingredients,
-                  minutes: Math.max(1, ingredients.length),
-                  favorite: false,
-                  before: null,
-                  after: null,
-                  feedback: {},
-                })
-              }
-            />
-            <div className="filters">
-              <label>
-                Rezept suchen
-                <input value={search} onChange={(e) => find(e.target.value)} />
-              </label>
-              <label>
-                Kategorie
-                <select
-                  value={category}
-                  onChange={(e) => filter(e.target.value)}
+            <div
+              className="idea-tabs"
+              role="group"
+              aria-label="Ideen auswählen"
+            >
+              {["Brotdosen", "Rezepte", "Fächerplaner"].map((view) => (
+                <button
+                  key={view}
+                  aria-pressed={ideaView === view}
+                  onClick={() => {
+                    setTemplate(undefined);
+                    setIdeaView(view);
+                  }}
                 >
-                  <option value="">Alle Kategorien</option>
-                  {[
-                    ...new Set([
-                      ...recipes.flatMap((r) => r.data.categories),
-                      ...data.categories.map((r) => r.data.name),
-                    ]),
-                  ].map((c) => (
-                    <option key={c}>{c}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                Vorhandene Zutaten
-                <input
-                  id="vorrat"
-                  placeholder="Gurke, Apfel"
-                  value={pantry}
-                  onChange={(e) => pan(e.target.value)}
-                />
-              </label>
+                  {view}
+                </button>
+              ))}
             </div>
-            <div className="actions">
-              {button(
-                quick ? "Alle Zeiten" : "Bis 3 Minuten",
-                () => setQuick(!quick),
-                Clock,
-              )}
-              {button(
-                "Eigenes Rezept",
-                () =>
-                  edit({
-                    kind: "recipes",
-                    title: "Privates Rezept",
-                    initial: newRecipe(),
-                  }),
-                Plus,
-              )}
-            </div>
-            <div className="gridcards">
-              {ranked
-                .filter(
-                  (r) =>
-                    (!quick || r.data.minutes <= 3) &&
-                    (!category || r.data.categories.includes(category)) &&
-                    r.data.title.toLowerCase().includes(search.toLowerCase()),
-                )
-                .map(tile)}
-            </div>
+            {ideaView === "Brotdosen" && (
+              <BoxGallery
+                key={kid}
+                child={child?.data}
+                customize={(b) => {
+                  setTemplate(b);
+                  setIdeaView("Fächerplaner");
+                  window.scrollTo(0, 0);
+                }}
+                pack={packIdea}
+              />
+            )}
+            {ideaView === "Fächerplaner" && (
+              <Compartments
+                key={kid + ":" + child?.data.slots + ":" + template?.id}
+                child={child?.data}
+                initialSlots={template?.slots}
+                pack={packIdea}
+              />
+            )}
+            {ideaView === "Rezepte" && (
+              <>
+                <div className="filters">
+                  <label>
+                    Rezept suchen
+                    <input
+                      value={search}
+                      onChange={(e) => find(e.target.value)}
+                    />
+                  </label>
+                  <label>
+                    Kategorie
+                    <select
+                      value={category}
+                      onChange={(e) => filter(e.target.value)}
+                    >
+                      <option value="">Alle Kategorien</option>
+                      {[
+                        ...new Set([
+                          ...recipes.flatMap((r) => r.data.categories),
+                          ...data.categories.map((r) => r.data.name),
+                        ]),
+                      ].map((c) => (
+                        <option key={c}>{c}</option>
+                      ))}
+                    </select>
+                  </label>
+                  <label>
+                    Vorhandene Zutaten
+                    <input
+                      id="vorrat"
+                      placeholder="Gurke, Apfel"
+                      value={pantry}
+                      onChange={(e) => pan(e.target.value)}
+                    />
+                  </label>
+                </div>
+                <div className="actions">
+                  {button(
+                    quick ? "Alle Zeiten" : "Bis 3 Minuten",
+                    () => setQuick(!quick),
+                    Clock,
+                  )}
+                  {button(
+                    "Eigenes Rezept",
+                    () =>
+                      edit({
+                        kind: "recipes",
+                        title: "Privates Rezept",
+                        initial: newRecipe(),
+                      }),
+                    Plus,
+                  )}
+                </div>
+                <div className="gridcards">
+                  {ranked
+                    .filter(
+                      (r) =>
+                        (!quick || r.data.minutes <= 3) &&
+                        (!category || r.data.categories.includes(category)) &&
+                        r.data.title
+                          .toLowerCase()
+                          .includes(search.toLowerCase()),
+                    )
+                    .map(tile)}
+                </div>
+              </>
+            )}
           </>
         )}
         {tab === "Tagebuch" && (

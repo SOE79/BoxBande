@@ -12,15 +12,17 @@ import type { Child, Ingredient } from "@/lib/model";
 
 export default function Compartments({
   child,
+  initialSlots,
   pack,
 }: {
   child?: Child;
+  initialSlots?: { category: Section; food: string }[];
   pack: (foods: Ingredient[]) => void;
 }) {
-  const [count, setCount] = useState(child?.slots ?? 3);
+  const [count, setCount] = useState(initialSlots?.length ?? child?.slots ?? 3);
   const [choices, setChoices] = useState<
     Record<number, { category: Section; food?: string }>
-  >({});
+  >(() => Object.fromEntries((initialSlots ?? []).entries()));
   const slots = Array.from({ length: count }, (_, i) => {
     const category = choices[i]?.category ?? sections[i % sections.length];
     const options = optionsFor(category, child);
@@ -100,7 +102,7 @@ export default function Compartments({
               <p>Für diese Auswahl gibt es nur diese Kombination.</p>
             )}
         </div>
-        <details>
+        <details open={!!initialSlots}>
           <summary>Fächer anpassen</summary>
           <div className="slot-grid">
             {slots.map(({ category, options, food }, i) => (

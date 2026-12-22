@@ -25,6 +25,22 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Ideen", exact: true })
     .first()
     .click();
+  const firstBox = page
+    .getByRole("article")
+    .filter({ hasText: "Apfel & Käsewürfel" });
+  await expect(firstBox).toContainText("Apfel · Gouda · Weizenvollkornbrot");
+  await page.getByRole("button", { name: "4 Fächer", exact: true }).click();
+  await expect(firstBox).toHaveCount(0);
+  await page
+    .getByRole("article")
+    .filter({ hasText: "Birne & Paprika" })
+    .getByRole("button", { name: "Anpassen", exact: true })
+    .click();
+  await expect(page.getByLabel("Anzahl der Fächer")).toHaveValue("4");
+  await expect(
+    page.getByRole("list", { name: "Vorgeschlagene Füllungen" }),
+  ).toContainText("Paprika");
+  await page.getByRole("button", { name: "Fächerplaner", exact: true }).click();
   const result = page.getByRole("list", { name: "Vorgeschlagene Füllungen" });
   await expect(result).toContainText("Apfel");
   await page.getByRole("button", { name: "Vorschläge suchen" }).click();
@@ -67,6 +83,7 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Ideen", exact: true })
     .first()
     .click();
+  await page.getByRole("button", { name: "Rezepte", exact: true }).click();
   await page.getByRole("button", { name: /Apfel-Käse-Stulle/ }).click();
   await page.getByRole("button", { name: "Brotdose packen" }).click();
   await page.getByRole("button", { name: "Speichern", exact: true }).click();

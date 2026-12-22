@@ -631,3 +631,91 @@ article h3 {
   flex-wrap: wrap;
   gap: 8px;
 }
+.idea-tabs,
+.box-counts,
+.box-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.idea-tabs {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+  gap: clamp(8px, 2vw, 26px);
+}
+.idea-tabs button,
+.box-counts button {
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--green);
+}
+.idea-tabs button {
+  border-bottom: 3px solid transparent;
+  padding: 0 2px;
+}
+.idea-tabs button[aria-pressed="true"] {
+  border-color: var(--green);
+}
+.box-counts button {
+  border-radius: 24px;
+  padding: 0 15px;
+  background: white;
+  border: 1px solid var(--line);
+}
+.box-counts button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+.box-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+.box-gallery article {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+.box-picture {
+  overflow: hidden;
+  width: 100%;
+}
+.box-picture img {
+  width: 100%;
+  aspect-ratio: 1.12;
+  object-fit: cover;
+}
+.box-caption {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.box-caption p {
+  color: #425b4d;
+  margin: 0 0 16px;
+}
+.box-buttons {
+  margin-top: auto;
+}
+.box-buttons .btn {
+  flex: 1;
+  padding-inline: 8px;
+  font-size: 0.94rem;
+}
+@media (max-width: 480px) {
+  .idea-tabs {
+    justify-content: space-between;
+    font-size: 0.92rem;
+  }
+  .box-counts {
+    gap: 5px;
+  }
+  .box-counts button {
+    font-size: 0.84rem;
+    padding: 0 8px;
+  }
+}
