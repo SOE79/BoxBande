@@ -75,6 +75,30 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Heute", exact: true })
     .first()
     .click();
+  await page.setViewportSize({ width: 390, height: 900 });
+  await page
+    .getByRole("button", { name: "Foto aufnehmen", exact: true })
+    .click();
+  const camera = page.getByRole("dialog", { name: "Foto aufnehmen" });
+  const shutter = camera.getByRole("button", { name: "Auslösen" });
+  await expect(shutter).toBeEnabled({ timeout: 15000 });
+  const stream = await camera
+    .locator("video")
+    .evaluateHandle(
+      (video) => (video as HTMLVideoElement).srcObject as MediaStream,
+    );
+  await shutter.click();
+  const photo = camera.getByRole("img", { name: "Aktuelles Bild" });
+  await expect(photo).toBeVisible();
+  await expect
+    .poll(() => stream.evaluate((s) => s.getTracks().map((t) => t.readyState)))
+    .toEqual(["ended"]);
+  const photoUrl = await photo.getAttribute("src");
+  await camera.getByRole("button", { name: "Speichern", exact: true }).click();
+  await expect(camera).toHaveCount(0);
+  await expect(
+    page.getByRole("img", { name: "Brotdose", exact: true }),
+  ).toHaveAttribute("src", photoUrl!);
   for (const width of [360, 390, 430, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     await expect(

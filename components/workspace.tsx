@@ -79,6 +79,7 @@ type Editing = {
   kind: Kind;
   title: string;
   initial: Fields;
+  photoFirst?: boolean;
   id?: string;
   etag?: string;
 };
@@ -209,12 +210,13 @@ export default function Workspace({ user }: { user: Profile }) {
     });
     return false;
   }
-  function lunch(r?: Row<Recipe>, source?: Lunch) {
+  function lunch(r?: Row<Recipe>, source?: Lunch, photoFirst = false) {
     if (!needKid()) return;
     show(null);
     edit({
       kind: "lunchboxes",
-      title: "Brotdose packen",
+      title: photoFirst ? "Foto aufnehmen" : "Brotdose packen",
+      photoFirst,
       initial: source
         ? { ...source, date: day, feedback: {}, before: null, after: null }
         : {
@@ -547,7 +549,16 @@ export default function Workspace({ user }: { user: Profile }) {
               {button(
                 "Foto aufnehmen",
                 () =>
-                  now ? change("lunchboxes", "Foto aufnehmen", now) : lunch(),
+                  now
+                    ? edit({
+                        kind: "lunchboxes",
+                        title: "Foto aufnehmen",
+                        initial: now.data,
+                        id: now.id,
+                        etag: now.etag,
+                        photoFirst: true,
+                      })
+                    : lunch(undefined, undefined, true),
                 Camera,
               )}
             </div>

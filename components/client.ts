@@ -16,7 +16,7 @@ export async function request<T = Record<string, unknown>>(
   if (!r.ok) throw Error(result.error ?? "Vorgang fehlgeschlagen.");
   return result;
 }
-export async function upload(file: File, catalog = false) {
+export async function upload(file: Blob, catalog = false) {
   if (file.size > 25000000) throw Error("Das Ausgangsbild ist zu groß.");
   const bitmap = await createImageBitmap(file);
   const ratio = Math.min(1, 1400 / Math.max(bitmap.width, bitmap.height));

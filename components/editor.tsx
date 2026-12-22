@@ -4,6 +4,7 @@ import { Button } from "./ui/button";
 import { X } from "lucide-react";
 import { ratings, type Ingredient, type Kind } from "@/lib/model";
 import { upload } from "./client";
+import { PhotoCamera } from "./photo-camera";
 export type Fields = Record<string, unknown>;
 export const labels: Record<string, string> = {
   name: "Name",
@@ -70,19 +71,92 @@ export function Editor({
   title,
   kind,
   initial,
+  photoFirst = false,
   save,
   close,
 }: {
   title: string;
   kind: Kind;
   initial: Fields;
+  photoFirst?: boolean;
   save: (v: Fields) => Promise<void>;
   close: () => void;
 }) {
   const [v, set] = useState(initial),
     [err, error] = useState(""),
+    [camera, setCamera] = useState<string | null>(photoFirst ? "before" : null),
     [busy, working] = useState(false);
   const edit = (k: string, val: unknown) => set((s) => ({ ...s, [k]: val }));
+  async function attachPhoto(key: string, photo: Blob) {
+    setCamera(null);
+    error("");
+    working(true);
+    try {
+      const id = await upload(photo, kind === "editorial");
+      edit(key, key === "image" ? "/api/photos/" + id : id);
+    } catch (x) {
+      error((x as Error).message);
+    } finally {
+      working(false);
+    }
+  }
+  function photoField(key: string, value: unknown) {
+    return (
+      <fieldset key={key} className="photo-field">
+        <legend>
+          {key === "before"
+            ? "Foto morgens"
+            : key === "after"
+              ? "Foto nachmittags"
+              : "Rezeptbild"}
+        </legend>
+        {!!value && (
+          <img
+            className="thumb"
+            src={key === "image" ? String(value) : "/api/photos/" + value}
+            alt="Aktuelles Bild"
+          />
+        )}
+        {camera === key ? (
+          <PhotoCamera
+            disabled={busy}
+            close={() => setCamera(null)}
+            onCapture={(photo) => void attachPhoto(key, photo)}
+          />
+        ) : (
+          <Button
+            type="button"
+            variant="outline"
+            disabled={busy}
+            onClick={() => setCamera(key)}
+          >
+            Kamera öffnen
+          </Button>
+        )}
+        <details open={camera === key || undefined}>
+          <summary>Handykamera oder Galerie verwenden</summary>
+          {[true, false].map((nativeCamera) => (
+            <label key={String(nativeCamera)}>
+              {nativeCamera
+                ? "Mit der Handykamera aufnehmen"
+                : "Aus der Galerie wählen"}
+              <input
+                type="file"
+                accept="image/*"
+                capture={nativeCamera ? "environment" : undefined}
+                disabled={busy}
+                onChange={(e) => {
+                  const photo = e.currentTarget.files?.[0];
+                  e.currentTarget.value = "";
+                  if (photo) void attachPhoto(key, photo);
+                }}
+              />
+            </label>
+          ))}
+        </details>
+      </fieldset>
+    );
+  }
   return (
     <div className="veil">
       <section
@@ -100,6 +174,7 @@ export function Editor({
         <form
           onSubmit={async (e) => {
             e.preventDefault();
+            if (busy) return;
             working(true);
             error("");
             try {
@@ -112,8 +187,10 @@ export function Editor({
             }
           }}
         >
+          {photoFirst && photoField("before", v.before)}
           {Object.entries(v).map(([k, val]) => {
             if (
+              (photoFirst && k === "before") ||
               ["childId", "recipeId", "week", "source"].includes(k) ||
               (kind === "plans" && k === "date")
             )
@@ -209,47 +286,7 @@ export function Editor({
                 </fieldset>
               );
             if (["before", "after", "image"].includes(k))
-              return (
-                <fieldset key={k}>
-                  <legend>
-                    {k === "before"
-                      ? "Foto morgens"
-                      : k === "after"
-                        ? "Foto nachmittags"
-                        : "Rezeptbild"}
-                  </legend>
-                  {!!val && (
-                    <img
-                      className="thumb"
-                      src={k === "image" ? String(val) : "/api/photos/" + val}
-                      alt="Aktuelles Bild"
-                    />
-                  )}
-                  {["Galerie", "Kamera"].map((m, i) => (
-                    <label key={m}>
-                      {m}
-                      <input
-                        type="file"
-                        accept="image/jpeg,image/png,image/webp"
-                        capture={i ? "environment" : undefined}
-                        onChange={async (e) => {
-                          const f = e.target.files?.[0];
-                          if (!f) return;
-                          working(true);
-                          try {
-                            const id = await upload(f, kind === "editorial");
-                            edit(k, k === "image" ? "/api/photos/" + id : id);
-                          } catch (x) {
-                            error((x as Error).message);
-                          } finally {
-                            working(false);
-                          }
-                        }}
-                      />
-                    </label>
-                  ))}
-                </fieldset>
-              );
+              return photoField(k, val);
             const options: Record<string, string[]> = {
               avatar: ["Fuchs", "Bär", "Hase", "Igel"],
               place: ["Kindergarten", "Schule"],

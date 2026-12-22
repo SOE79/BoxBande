@@ -7,7 +7,13 @@ export default defineConfig({
   timeout: 120000,
   use: {
     baseURL,
-    launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined },
+    launchOptions: {
+      executablePath: process.env.CHROMIUM_PATH || undefined,
+      args: [
+        "--use-fake-device-for-media-stream",
+        "--use-fake-ui-for-media-stream",
+      ],
+    },
   },
   webServer: {
     command: "npm run dev -- --webpack --hostname localhost --port 3127",
