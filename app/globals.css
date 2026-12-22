@@ -547,19 +547,33 @@ article h3 {
   background: #edf2e8;
   margin: 0 0 20px;
 }
-.compartments summary {
-  cursor: pointer;
+.compartments h2 {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   padding: 16px;
+  font-size: 1.35rem;
+}
+.compartments summary {
+  cursor: pointer;
+  padding: 10px 0;
   color: var(--green);
+  font-weight: 600;
 }
-.compartments summary span {
-  flex: 1;
+.slot-controls,
+.slot-result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
 }
-.compartments summary small {
-  display: block;
+.slot-result li {
+  display: grid;
+  gap: 3px;
+  padding: 10px 14px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid var(--line);
 }
 .compartment-body {
   display: grid;

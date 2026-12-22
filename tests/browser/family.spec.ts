@@ -25,10 +25,11 @@ test("Familienablauf ohne KI auf fünf Bildschirmbreiten", async ({ page }) => {
     .getByRole("button", { name: "Ideen", exact: true })
     .first()
     .click();
-  await page.getByText("Ideen nach Fächern", { exact: true }).click();
-  await page
-    .getByRole("button", { name: "Andere Kombination vorschlagen" })
-    .click();
+  const result = page.getByRole("list", { name: "Vorgeschlagene Füllungen" });
+  await expect(result).toContainText("Apfel");
+  await page.getByRole("button", { name: "Vorschläge suchen" }).click();
+  await expect(result).toContainText("Birne");
+  await page.getByText("Fächer anpassen", { exact: true }).click();
   await expect(
     page
       .getByRole("group", { name: "Fach 1", exact: true })
